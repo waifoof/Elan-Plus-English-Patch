@@ -119,6 +119,10 @@ and the [engine notes](docs/ENGINE_NOTES.md) for how the game works.
 Bug reports and text fixes are very welcome, especially from Japanese speakers who can check the
 machine translation against the original. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
+
 ## Credits
 
 - **Project and direction:** waifoof
